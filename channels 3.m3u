@@ -1,0 +1,7 @@
+#EXTM3U url-tvg="https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/xmltv.xml" x-tvg-url="https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/xmltv.xml"
+#EXTINF:0 tvg-id="C1.145.ersatztv.org" channel-id="hmtxKmgpZ0GukdBVO-ix0A" channel-number="1" CUID="hmtxKmgpZ0GukdBVO-ix0A" tvg-chno="1" tvg-name="ErsatzTV" tvg-logo="https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/logos/gen?text=ErsatzTV" group-title="ErsatzTV" tvc-stream-vcodec="h264" tvc-stream-acodec="aac", ErsatzTV
+https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/channel/1.ts
+#EXTINF:0 tvg-id="C2.146.ersatztv.org" channel-id="Si8BIHzZIkW6rjLNono34g" channel-number="2" CUID="Si8BIHzZIkW6rjLNono34g" tvg-chno="2" tvg-name="SBC 1" tvg-logo="https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/logos/E41792284C7A035C8105B9DCFF744588.jpg" group-title="SBC" tvc-stream-vcodec="h264" tvc-stream-acodec="aac", SBC 1
+https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/channel/2.ts
+#EXTINF:0 tvg-id="C3.147.ersatztv.org" channel-id="i4p0MdVEs0m7lyy30V2OZQ" channel-number="3" CUID="i4p0MdVEs0m7lyy30V2OZQ" tvg-chno="3" tvg-name="SBC 2" tvg-logo="https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/logos/436C2E124B13A2A0CFF132D65A712F58.jpg" group-title="SBC " tvc-stream-vcodec="h264" tvc-stream-acodec="aac", SBC 2
+https://eradicate-footpad-reemerge.ngrok-free.dev/iptv/channel/3.ts
